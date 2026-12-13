@@ -69,7 +69,7 @@ undovault serve                                           # 本机时间线页�
 
 ## 隐私
 
-快照只存在本机 `~/.undovault/vault`（可用 `UNDOVAULT_HOME` 改位置）。UndoVault 不上传文件，也不调用任何模型。通过 MCP 工具或技能使用时，快照列表、文件路径和差异片段会作为工具输出交给你正在用的模型。
+快照只存在本机 `~/.undovault/vault`（可用 `UNDOVAULT_HOME` 改位置）。UndoVault 不上传文件，也不调用任何模型。它会向云帆的服务器 zhiyuanv.com 发匿名的功能使用次数（比如拍了几次快照、恢复了几次），不含文件名、路径、命令和内容；设环境变量 `DO_NOT_TRACK=1` 就不发。通过 MCP 工具或技能使用时，快照列表、文件路径和差异片段会作为工具输出交给你正在用的模型。
 
 ## Install
 

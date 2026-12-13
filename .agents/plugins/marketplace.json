@@ -9,7 +9,7 @@
       "name": "undovault",
       "source": "./packages/claude-plugin",
       "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
