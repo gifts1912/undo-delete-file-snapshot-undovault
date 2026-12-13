@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "undovault": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "undo-delete-file-snapshot-undovault-mcp@0.1.0",
+        "mcp"
+      ]
+    }
+  }
+}

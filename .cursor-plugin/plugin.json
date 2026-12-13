@@ -1,0 +1,42 @@
+{
+  "name": "undovault",
+  "displayName": "Undo Delete & File Snapshot · UndoVault",
+  "version": "0.1.0",
+  "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/undovault.html",
+  "license": "MIT",
+  "keywords": [
+    "误删恢复",
+    "文件快照",
+    "撤销删除",
+    "文件恢复",
+    "回滚",
+    "快照",
+    "误删",
+    "undo delete",
+    "file snapshot",
+    "undo",
+    "rollback",
+    "snapshot",
+    "backup",
+    "restore",
+    "recover deleted files",
+    "rm -rf",
+    "file recovery",
+    "checkpoint",
+    "ai agent",
+    "deepseek",
+    "mcp",
+    "undovault",
+    "撤销",
+    "恢复删除文件",
+    "备份"
+  ],
+  "skills": "./skills/",
+  "repository": "https://github.com/zhiyuanvision-lang/undo-delete-file-snapshot-undovault"
+}

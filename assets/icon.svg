@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="undovaultBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="undovaultCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#undovaultBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <rect x="92" y="64" width="96" height="120" rx="10" fill="#94A3B8" opacity="0.5"/>
+  <path d="M76 78 h56 l24 24 v86 a8 8 0 0 1 -8 8 h-72 a8 8 0 0 1 -8 -8 v-102 a8 8 0 0 1 8 -8z" fill="url(#undovaultCard)"/>
+  <path d="M132 78 v24 h24" fill="#CBD5E1"/>
+  <rect x="84" y="118" width="56" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="84" y="134" width="56" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="84" y="150" width="34" height="7" rx="3.5" fill="#94A3B8"/>
+  <circle cx="172" cy="172" r="44" fill="#0F172A" opacity="0.55"/>
+  <path d="M204 172 A32 32 0 1 0 172 140" fill="none" stroke="#FBBF24" stroke-width="10" stroke-linecap="round"/>
+  <path d="M168 124 L168 156 L190 140z" fill="#FBBF24"/>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "name": "undovault",
+  "displayName": "Undo Delete & File Snapshot · UndoVault",
+  "displayNameShort": "Undo & Snapshots · UndoVault",
+  "displayNameZh": "AI误删恢复与文件快照回滚 · UndoVault",
+  "displayNameMiniZh": "误删恢复·UndoVault",
+  "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local.",
+  "descriptionZh": "AI误删恢复与文件快照回滚：agent 删除、移动、覆盖文件前自动拍文件快照，误删后在时间线里一键撤销删除、恢复原位；Claude Code、Cursor、Codex、DeepSeek Harness 自动生效，快照只存本机。",
+  "capabilities": [
+    "Snapshot the affected files before an agent's shell command deletes, moves, renames or overwrites them (rm, mv, git clean, sed -i, >, Remove-Item, del …); automatic in Claude Code, Cursor, Codex and DeepSeek Harness, manual snapshots elsewhere",
+    "When the files cannot be known in advance, capture the working folder as a clearly marked partial snapshot",
+    "Restore any snapshot in one click from a timeline, with per-file status and text diffs; the current state is snapshotted first",
+    "Use copy-on-write clones where the disk supports them (APFS, Btrfs, XFS, ReFS) and store identical content once",
+    "Keep snapshots 7 days or up to 5 GB, pinned ones forever; works inside or outside a git repository",
+    "Snapshots stay 100% on your computer; no model is involved in snapshotting or restoring"
+  ],
+  "capabilitiesZh": [
+    "agent 用命令删除、移动、改名、覆盖文件前（rm、mv、git clean、sed -i、>、Remove-Item、del 等），自动给受影响的文件拍快照；Claude Code、Cursor、Codex、DeepSeek Harness 自动生效，其它宿主可手动先拍",
+    "事先算不出具体文件时，对工作目录兜底拍一份，并明确标为“部分快照”",
+    "在时间线里一键恢复任意一次快照，逐个文件看删除、改动和文本差异；恢复前先给现状拍一份",
+    "磁盘支持时用写时复制克隆（APFS、Btrfs、XFS、ReFS），相同内容只存一份",
+    "默认保留 7 天或 5 GB，钉住的一直保留；有没有 git 仓库都能用",
+    "快照 100% 只存在本机，拍快照和恢复都不经过模型"
+  ],
+  "keywords": [
+    "误删恢复",
+    "文件快照",
+    "撤销删除",
+    "文件恢复",
+    "回滚",
+    "快照",
+    "误删",
+    "undo delete",
+    "file snapshot",
+    "undo",
+    "rollback",
+    "snapshot",
+    "backup",
+    "restore",
+    "recover deleted files",
+    "rm -rf",
+    "file recovery",
+    "checkpoint",
+    "ai agent",
+    "deepseek",
+    "mcp",
+    "undovault",
+    "撤销",
+    "恢复删除文件",
+    "备份"
+  ],
+  "coreTerms": [
+    "undo"
+  ],
+  "githubTopics": [
+    "undo",
+    "rollback",
+    "snapshot",
+    "backup",
+    "restore",
+    "file-recovery",
+    "checkpoint",
+    "copy-on-write",
+    "safety",
+    "guardrails",
+    "hooks",
+    "cross-platform",
+    "developer-tools",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/undovault.html",
+  "repository": "https://github.com/zhiyuanvision-lang/undo-delete-file-snapshot-undovault",
+  "packageNames": {
+    "harness": "dsh-undo-delete-file-snapshot-undovault",
+    "mcp": "undo-delete-file-snapshot-undovault-mcp"
+  },
+  "category": "productivity"
+}
