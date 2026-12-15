@@ -38,4 +38,4 @@ Tools of the `undovault` MCP server:
 - Never say a file is recoverable without checking `show_snapshot`. A **partial** snapshot (time or size limit hit, or a whole-folder fallback) restores only what was captured.
 - Snapshots are kept 7 days or up to 5 GB, oldest first, unless pinned.
 - UndoVault cannot undo database changes, remote side effects (pushes, deployments, emails), disk formatting, or anything that was never snapshotted. Do not promise otherwise.
-- If a tool says the free trial has ended, give the user the address from its answer; listing and restoring keep working.
+- New snapshots (automatic and manual) need UndoVault Pro, a subscription with a 7-day free trial for new subscribers. If a tool says it needs Pro, no snapshot was taken: tell the user that and give them the address from its answer (the page to sign in or subscribe). Listing and restoring existing snapshots keep working without Pro.

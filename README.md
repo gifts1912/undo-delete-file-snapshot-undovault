@@ -40,7 +40,7 @@ agent 用命令删除、移动、改名、覆盖文件之前，先给受影响�
 
 `undovault install` 登记 MCP 服务，并在机器上已有的 Claude Code、Cursor、Codex 里装钩子（只增删自己的一条，别人的钩子不动；配置文件不是合法 JSON 时报错并原样留下）。`undovault hooks status` 查看，`undovault uninstall` 全部撤掉。
 
-钩子从不拦命令：拍快照出错、超时、试用到期，命令都照常执行。一条命令在几秒内被两处钩子同时触发时只拍一次。
+钩子从不拦命令：拍快照出错、超时、没有 Pro，命令都照常执行（没有 Pro 时不拍，并提示一句）。一条命令在几秒内被两处钩子同时触发时只拍一次。
 
 MCP 工具：`plan_snapshot`、`snapshot_paths`、`list_snapshots`、`show_snapshot`、`diff_snapshot_file`、`restore_snapshot`、`pin_snapshot`、`open_undovault_panel`。
 
@@ -59,13 +59,20 @@ undovault hooks [status|install|uninstall] [--hosts claude-code,cursor,codex]
 undovault serve                                           # 本机时间线页面（只监听 127.0.0.1）
 ```
 
-出错时退出码 1（`--json` 时输出 `{"error","code"}`，如 `NOT_FOUND`）；试用到期时拍快照退出码 3（`TRIAL_ENDED`），列出和恢复不受影响。
+出错时退出码 1（`--json` 时输出 `{"error","code"}`，如 `NOT_FOUND`）；没有 Pro 时拍快照退出码 3（`PRO_REQUIRED`），列出和恢复不受影响。
 
 ## 管不到的
 
 - 脚本和程序内部做的事、数据库里的改动、推送和部署这类远程操作、格式化磁盘；
 - 快照之前就已经不在的文件，以及超过保留期被清理掉的快照；
 - 部分快照只能恢复当时拍到的那些文件。
+
+## 收费
+
+- **免费**：查看时间线、比较、恢复已有的快照，`plan`（看一条命令会动哪些路径），置顶和清理，永远不需要登录：不会因为没付费就扣住你自己的文件。
+- **Pro**：拍新快照，包括 agent 删改文件前的自动快照和手动快照。没有 Pro 时钩子照常放行命令，只是不拍，并提示一句。
+- Pro 为连续包月 ¥3.9 / 月（微信支付，自动续费）；海外为连续包年 $19.9 / 年（银行卡）。新用户首次订阅免费试用 7 天：签约（或在结账页填卡）当天不扣费，7 天后才扣首期，试用期内取消不收费。可随时取消，取消后可用到已付费周期结束。没有不登录的试用。
+- 此前已买断的用户权益不变，永久有效。
 
 ## 隐私
 

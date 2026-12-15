@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-14)
+
+- Pro (automatic and manual snapshots) is now a subscription: ¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers after signing up (nothing is charged for the first 7 days; cancel any time). The trial without an account is gone: without Pro no new snapshot is taken and the hook, CLI (exit code 3, `PRO_REQUIRED`, was `TRIAL_ENDED`) and tools say so; commands are never blocked, and listing, comparing and restoring existing snapshots stay free. Earlier one-time purchases remain valid forever.
+
+- Migrate Official MCP Registry namespace to `com.zhiyuanv/undovault` and mirror public repo on GitLab.
+
 ## 0.1.1
 
 - Counts which features are used (automatic and manual snapshots, compare, restore) as anonymous numbers: no file names, paths, commands or contents are sent. `DO_NOT_TRACK=1` turns it off.
