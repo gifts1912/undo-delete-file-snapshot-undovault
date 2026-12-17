@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+## 0.1.4 (2026-12-17)
+
+- Update public repository and issue tracker links to `https://github.com/gifts1912`.
+
+- New snapshots are free for the first 5 uses, without sign-in. All snapshots taken while working in one project are one use, until two hours pass without one. Listing and restoring stay free.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards.
+- Fixed: `undovault install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+- Fixed: `undovault hooks install cursor` and `hooks uninstall cursor` change only that host.
+
 ## 0.1.2 (2026-12-14)
 
 - Pro (automatic and manual snapshots) is now a subscription: ¥3.9 / month in mainland China or $19.9 / year elsewhere, with a 7-day free trial for new subscribers after signing up (nothing is charged for the first 7 days; cancel any time). The trial without an account is gone: without Pro no new snapshot is taken and the hook, CLI (exit code 3, `PRO_REQUIRED`, was `TRIAL_ENDED`) and tools say so; commands are never blocked, and listing, comparing and restoring existing snapshots stay free. Earlier one-time purchases remain valid forever.
