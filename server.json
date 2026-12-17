@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/undovault",
   "title": "Undo Delete & File Snapshot · UndoVault",
   "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/undovault.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "undo-delete-file-snapshot-undovault-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },
