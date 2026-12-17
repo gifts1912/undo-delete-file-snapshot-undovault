@@ -1,0 +1,3 @@
+- insert:
+    - id: undovault
+      name: dsh-undo-delete-file-snapshot-undovault
