@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/undovault",
   "title": "Undo Delete & File Snapshot · UndoVault",
-  "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot.",
-  "version": "0.1.5",
+  "description": "Undo delete and file snapshot: save files before an AI agent deletes, moves or overwrites them.",
+  "version": "0.1.6",
   "websiteUrl": "https://zhiyuanv.com/undovault.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "undo-delete-file-snapshot-undovault-mcp",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "transport": {
         "type": "stdio"
       },

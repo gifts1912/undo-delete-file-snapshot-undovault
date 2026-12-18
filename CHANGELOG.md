@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.6 (2026-12-17)
+
+- Fixed: in VS Code, links in the panel (the website, buying, other tools) did nothing. They now open in your browser after VS Code asks once.
+
 ## 0.1.5 (2026-12-17)
 
 - Fixed: the UndoVault panel did not open in newer DeepSeek Harness versions (0.3.0 and its previews).
