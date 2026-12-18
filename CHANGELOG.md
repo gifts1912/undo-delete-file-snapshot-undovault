@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.7 (2026-12-17)
+
+- The DeepSeek Harness package now names its source repository, so the Harness plugin list can show its version and downloads.
+
 ## 0.1.6 (2026-12-17)
 
 - Fixed: in VS Code, links in the panel (the website, buying, other tools) did nothing. They now open in your browser after VS Code asks once.
