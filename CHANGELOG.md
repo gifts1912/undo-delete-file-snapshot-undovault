@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.9 (2026-12-21)
+
+- VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
+- Narrow panels: the refund confirmation and error messages are no longer cut off.
+
+
 ## 0.1.8 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
