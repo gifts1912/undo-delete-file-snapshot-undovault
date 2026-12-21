@@ -30,7 +30,7 @@ Tools of the `undovault` MCP server:
 ## Before risky work
 
 - If automatic hooks are not installed (WorkBuddy, Qoder, Antigravity, or `show`/`hooks status` says so), call `plan_snapshot` with the exact command, then `snapshot_paths` with the listed paths (for "fallback" results, snapshot the working folder) **before** running it.
-- Scripts (`./clean.sh`, `npm run clean`, `make clean`) are not inspected automatically: snapshot the folder first if it matters.
+- Readable scripts (`./clean.sh`, `npm run clean`) and `make`, `just`, `task` targets are read to find the files they delete. What compiled programs, formatters, CMake or Gradle do is not visible: snapshot the folder first if it matters.
 
 ## Rules
 

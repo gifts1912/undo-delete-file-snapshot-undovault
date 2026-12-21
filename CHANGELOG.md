@@ -2,24 +2,43 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Fixed: a file changed to the same size within milliseconds of its snapshot could be shown as unchanged; files written just before a snapshot are now compared by content.
+- Fixed: on Windows, filtering the timeline by a file or folder always said that no snapshot covers it.
+- Shell commands are now read with a real bash parser (unbash) and followed the way the shell would run them: variables, arrays, loops, `while read`, functions, subshells, `cd` chains, `xargs`, heredoc scripts, and readable scripts such as `./clean.sh` or `npm run clean`. In our test of 369 destructive commands, each actually run in a sandbox, missed files went from 77 commands to 0, and whole-folder fallbacks from 81 to 2.
+- Newly covered commands: `sort -o`, `install`, `patch`, `git apply`, `git stash`, `tar -x`, `unzip -o`, `curl -o`, `ruby -i`, `ed`, `sqlite3`, and writing through symbolic links. On Windows: `.ps1` and `.bat` scripts, `robocopy /MIR`, `del /s`, `Export-Csv`, `Start-Process`, here-strings.
+- `make`, `just` and `task`: the Makefile, justfile or Taskfile is read to find the files a target deletes or overwrites. These tools are never started, because even `make -n` runs `$(shell …)` and lines marked `+`. A build file that cannot be fully read and contains delete commands falls back to a folder snapshot.
+- awk programs: `print > "file"`, `>>`, `system("rm …")`, commands piped to `sh`, and `gawk -i inplace`.
+- git: combined short options in any order (`git stash -uq`, `git clean -qfd`, `git checkout -fq`) and shortened long options; `git stash -u` also keeps empty folders; new files added by `git add` earlier in the same command; ignored files overwritten when switching branches; `git diff --output`, `git archive -o`.
+- Any program given an output option (`-o file`, `-out file`, `--output=file` and similar) that points at an existing file: that file is captured first. Also `w file` in sed scripts, the second file of `uniq`, and folders merged by `ditto`.
+- git: files that become untracked earlier in the same command (`git rm --cached`, `git reset <older commit>`, `git update-index --force-remove`) are included when `git clean` or `git stash -u` follows.
+- Fixed: on Windows, two files with the same size and time could be mixed up, so restoring one brought back the content of the other.
+- Fixed: a file replaced by another of the same size and time (`mv a b`) was reported as unchanged and not restored; the same for a symbolic link pointing somewhere else.
+- Fixed: files in a read-only folder could not be restored; one very large file stopped the rest of its folder from being captured; restoring an expired snapshot could fail because it was pruned first; a damaged stored copy is no longer written over your file.
+- Fixed: in Claude Code on Windows, commands of the Bash tool were read as PowerShell.
+- Fixed: a command that creates a symbolic link and then deletes through it now snapshots the real files.
+- Fixed: asking for the snapshots of a path that has none no longer answers that there are no snapshots at all.
+- A command whose files do not exist takes no snapshot and no free use.
+- The store folder is readable only by you (macOS, Linux).
+- Panel: changes open right under the file you choose, also from the keyboard; copy buttons; GBK and UTF-16 text is shown; opening from a file says that the timeline is filtered; in DeepSeek Harness the panel shows that auto-snapshot is on; narrow panels are easier to use; the command check uses plain words; readable colors in dark mode; the English panel, example and hook messages no longer contain Chinese.
+
 ## 0.1.10 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.9 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.8 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.7 (2026-12-17)
 

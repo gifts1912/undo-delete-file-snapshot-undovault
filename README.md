@@ -18,13 +18,13 @@ agent 用命令删除、移动、改名、覆盖文件之前，先给受影响�
 ## 能做什么
 
 - **命令执行前自动快照**：在宿主“命令执行前”的钩子里读出 agent 将要执行的命令，在本机解析它会动到哪些文件：
-  - Shell：`rm`、`unlink`、`rmdir`、`mv`、`cp`/`rsync`/`ln -f` 的覆盖目标、`find … -delete` / `-exec rm`、`xargs rm`、`git clean`（用 `--dry-run` 列出将删的文件）、`git checkout -- 路径` / `git restore` / `git reset --hard` / `git checkout -f`（只拍有改动的文件）、`git rm`、`sed -i`、`perl -i`、`truncate`、`dd of=`、`tee`、`>` 覆盖重定向，以及 `bash -c`、`eval`、`sudo`、`env`、`$(…)` 里套着的命令和 `if … then`、`while`/`for … do` 里的命令（循环变量代表哪些文件事先不知道时，按下面的兜底处理）；
+  - Shell：`rm`、`unlink`、`rmdir`、`mv`、`cp`/`rsync`/`ln -f`/`install` 的覆盖目标、`find … -delete` / `-exec rm`、`xargs`、`git clean`（用 `--dry-run` 列出将删的文件）、`git checkout` / `git restore` / `git reset --hard` / `git stash`（只拍有改动的文件；`-u`、`-a` 连未跟踪的文件和空目录）、`git rm`、`sed -i`、`perl -i`、`truncate`、`dd of=`、`tee`、`sort -o`、`patch`、`tar -x` / `unzip -o`、`>` 覆盖重定向、awk 程序里的 `print > "文件"` 和 `system("rm …")`、`gawk -i inplace`、sed 脚本里的 `w 文件`。不认识的程序写了 `-o 文件`、`-out 文件`、`--output=文件` 这类参数、而那个文件已经存在时，也先拍这个文件。同一条命令里先 `git rm --cached`、`git reset 旧提交` 再 `git clean` 的，刚变成未跟踪的文件也算进去。变量、数组、花括号、通配、`cd`、子 shell、`if`、`for`、`while read`、函数、`bash -c`、heredoc 里的脚本都按 shell 的规则算；`./clean.sh`、`npm run clean` 这类读得到内容的脚本会读进去看；`make clean`、`just clean`、`task clean` 会自己读 Makefile、justfile、Taskfile 算出要执行的命令，从不启动它们（`make -n` 也会执行 `$(shell …)` 和带 `+` 的行）；
   - PowerShell：`Remove-Item`（含 `ri`、`rm`、`del`、`rd` 等别名，`-Path` 通配和 `-LiteralPath`）、`Move-Item`、`Rename-Item`、`Copy-Item`、`Set-Content`、`Out-File`、`Clear-Content`，`-WhatIf` 不拍；
-  - cmd：`del`/`erase`、`rd`/`rmdir`、`move`、`copy`、`xcopy`、`robocopy`、`ren`；
+  - cmd：`del`/`erase`、`rd`/`rmdir`、`move`、`copy`、`xcopy`、`robocopy`、`ren`，以及 `.bat`、`.ps1` 脚本里的这些命令；
   - Codex 的 `apply_patch`：要删除和要改的文件。
   只读命令（`ls`、`git status`、`npm test`、`grep`）不拍。
-- **算不出文件时兜底**：变量展开不了、`xargs` 前面不是列目录的命令、内联的 Python/Node 代码里有删除，这类事先算不出具体文件的，对工作目录拍一份，明确标成“部分快照”；拍的时候有时间和大小上限（默认 10 秒、2 万个文件、2 GB），超了也标“部分快照”。脚本（`./clean.sh`、`npm run clean`）内部做什么查不到，只在说明里提醒，建议先手动拍。
-- **时间线和一键恢复**：按天列出每次快照（哪个宿主、哪条命令、多少文件），点开看每个文件现在是“已删除 / 已改动 / 未变 / 快照后新出现”，文本文件看逐行差异，删掉的文件看前 60 行。恢复要点两下确认；恢复前先给现状拍一份（恢复错了还能再恢复回来：恢复那一份就撤销了这次恢复，这次恢复重新建出来、之后没改过的文件也一起拿掉），快照之后新出现的其他文件默认保留。可以只恢复部分路径，或者恢复到另一个目录。
+- **算不出文件时兜底**：参数来自未知的变量、要删的清单来自联网或别的程序的输出、内联的 Python/Node 代码里路径是拼出来的，这类事先算不出具体文件的，对工作目录（路径前半段写明了就只对那个目录）拍一份，明确标成“部分快照”；拍的时候有时间和大小上限（默认 10 秒、2 万个文件、2 GB），超了也标“部分快照”。为了算准，`find`、`ls`、`git ls-files` 这类只读命令会先跑一遍问结果，合计最多 3 秒。Makefile、justfile、Taskfile 里有读不懂的写法、又含删除命令时也这样兜底。读不到内容的脚本只在说明里提醒，建议先手动拍。
+- **时间线和一键恢复**：按天列出每次快照（哪个宿主、哪条命令、多少文件），点开看每个文件现在是“已删除 / 已改动 / 未变 / 快照后新出现”，文本文件（UTF-8、GBK、UTF-16）看逐行差异，删掉的文件看前 60 行。恢复要点两下确认；恢复前先给现状拍一份（恢复错了还能再恢复回来：恢复那一份就撤销了这次恢复，这次恢复重新建出来、之后没改过的文件也一起拿掉），快照之后新出现的其他文件默认保留。可以只恢复部分路径，或者恢复到另一个目录。
 - **省空间**：相同内容只存一份（SHA-256）；macOS APFS 上用系统的写时复制克隆（`cp -c`），Linux（Btrfs、XFS）和 Windows（ReFS / Dev Drive）上用 Node 的 `copyFile` 克隆选项，不支持时退回普通复制。`node_modules`、`.venv`、`__pycache__`、`.next` 这类能重新生成的目录和带 `CACHEDIR.TAG` 的缓存目录不拍。
 - **保留策略**：默认保留 7 天或总量 5 GB（先删最旧的），钉住的一直保留，最近一小时的不删。
 
@@ -63,7 +63,8 @@ undovault serve                                           # 本机时间线页�
 
 ## 管不到的
 
-- 脚本和程序内部做的事、数据库里的改动、推送和部署这类远程操作、格式化磁盘；
+- 程序内部做的事（编译出来的程序、格式化工具、CMake 和 Gradle 之类的构建工具；`make`、`just`、`task` 只看它们文件里写的命令，命令启动的程序再做什么看不到）、数据库里的改动、推送和部署这类远程操作、格式化磁盘；
+- 不认识的程序不写 `-o` 这类参数、直接把结果写进某个已有文件的（`程序 输入 输出`），认不出来，只认得 `uniq`、`xxd`、`ffmpeg`、`convert` 等常见的几个；`>>` 和 `tee -a` 只在末尾追加，原内容还在，不拍；
 - 快照之前就已经不在的文件，以及超过保留期被清理掉的快照；
 - 部分快照只能恢复当时拍到的那些文件。
 
