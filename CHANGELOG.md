@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.1.8 (2026-12-20)
+
+- Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
+- VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
+- An account that already has Pro is no longer handed an unpaid order.
+
+
 ## 0.1.7 (2026-12-17)
 
 - The DeepSeek Harness package now names its source repository, so the Harness plugin list can show its version and downloads.

@@ -1,6 +1,6 @@
 {
   "name": "dsh-undo-delete-file-snapshot-undovault",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local.",
   "homepage": "https://zhiyuanv.com/undovault.html",
   "repository": {
