@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
+- The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
+
+
 ## 0.1.9 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
