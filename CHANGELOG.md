@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.1.13 (2026-12-22)
+
+- Fixed: the link that switches the payment window between WeChat Pay and a bank card did nothing.
+- Easier to read: stronger contrast for the example strip and the payment status, and the price note always matches the amount charged.
+
 ## 0.1.12 (2026-12-22)
 
 - Viewing, comparing and restoring snapshots stay free. New snapshots are free for 3 work sessions; after that Pro is needed.
