@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.1.15 (2026-12-22)
+
+- The Pro window is shorter: it no longer links to the page of the plugin you already have.
+- New users see one recommendation of NoteHandoff, our free AI notes app, the first time they open the panel. It appears once per computer, and "don't recommend this" turns it off.
+- Recommendations of NoteHandoff share one card design.
 
 ## 0.1.14 (2026-12-22)
 
