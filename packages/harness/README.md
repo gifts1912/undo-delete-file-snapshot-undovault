@@ -11,6 +11,6 @@ Snapshots stay on this computer in `~/.undovault/vault` (deduplicated; copy-on-w
 
 Not covered: what programs do internally (compiled tools, formatters, CMake or Gradle), databases and remote side effects, disk formatting.
 
-Listing, comparing and restoring existing snapshots are free. Taking new snapshots (automatic and manual) is free for the first 5 uses, without sign-in; one work session in a project is one use. After that it needs Pro: ¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere. Without Pro the command still runs; no snapshot is taken and a note says so.
+Listing, comparing and restoring existing snapshots are free. Taking new snapshots (automatic and manual) is free for the first 3 uses, without sign-in; one work session in a project is one use. After that it needs Pro: ¥19.9 lifetime (7-day full refund) in mainland China or $5 lifetime (7-day full refund) elsewhere. Without Pro the command still runs; no snapshot is taken and a note says so.
 
 https://zhiyuanv.com/undovault.html
