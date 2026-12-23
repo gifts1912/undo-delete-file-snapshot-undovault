@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "undovault",
   "displayName": "Undo Delete & File Snapshot · UndoVault",
-  "version": "0.1.15",
+  "version": "0.1.16",
   "description": "Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [

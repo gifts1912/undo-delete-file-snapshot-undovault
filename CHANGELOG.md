@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.16 (2026-12-23)
+
+- Recommendations of our other tools look the same everywhere: one card with an icon, a title and a line of text. A click anywhere on the card opens the product's page.
+- If signing in cannot be finished after the code was accepted, the message now says to ask for a new code instead of blaming the mail service.
+- NoteHandoff is described as a notes app for everyone, not only developers.
+
 ## 0.1.15 (2026-12-22)
 
 - The Pro window is shorter: it no longer links to the page of the plugin you already have.
