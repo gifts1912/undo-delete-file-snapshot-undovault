@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.17 (2026-12-23)
+
+- Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.
+
 ## 0.1.16 (2026-12-23)
 
 - Recommendations of our other tools look the same everywhere: one card with an icon, a title and a line of text. A click anywhere on the card opens the product's page.
