@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "undo-delete-file-snapshot-undovault-mcp@0.1.18",
+        "undo-delete-file-snapshot-undovault-mcp@0.1.20",
         "mcp"
       ]
     }

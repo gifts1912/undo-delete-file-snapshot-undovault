@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.20 (2026-12-26)
+
+- Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
+
+## 0.1.19 (2026-12-25)
+
+- DeepSeek Harness desktop app: syncing a purchase made on the website now opens the browser with one click, instead of showing a link to click again.
+
 ## 0.1.18 (2026-12-25)
 
 - DeepSeek Harness: the "+" page in the right sidebar now has a card for this plugin that says what it does; a click opens the plugin.
