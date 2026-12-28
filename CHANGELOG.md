@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.21 (2026-12-28)
+
+- Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
+
 ## 0.1.20 (2026-12-26)
 
 - Billing & Account UI: Remove legacy 7-day refund copy and in-plugin refund button across web panels, paywall banners, and skill guides.
