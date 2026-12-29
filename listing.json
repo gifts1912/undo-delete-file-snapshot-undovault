@@ -4,9 +4,9 @@
   "displayNameShort": "Undo & Snapshots · UndoVault",
   "displayNameZh": "AI误删恢复与文件快照回滚 · UndoVault",
   "displayNameMiniZh": "误删恢复·UndoVault",
-  "description": "Undo delete and file snapshots: save affected files before an agent deletes, moves or overwrites them, then review and restore in one click. No git needed.",
-  "descriptionZh": "AI误删恢复与文件快照回滚：agent 用命令删除、移动、覆盖文件前，先自动给受影响的文件拍快照；删错了打开时间线，看清哪些文件没了、改了什么，一键恢复原位。不依赖 git，快照只存本机。",
-  "githubDescription": "Undo delete & file snapshot plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness AI误删恢复与文件快照回滚插件：snapshot files before an agent deletes, moves or overwrites them, then roll back from a timeline. Snapshots stay local.",
+  "description": "Undo delete, file recovery and snapshot rollback: save affected files before an AI agent deletes, moves or overwrites them (even rm -rf), then review the timeline and restore backups locally with no git needed.",
+  "descriptionZh": "AI误删恢复与文件快照回滚：Agent删除移动或覆盖文件前自动拍备份快照，支持撤销删除与文件恢复，删错后按时间线查看改动并一键恢复删除文件回原位；不依赖git，存本机。",
+  "githubDescription": "Undo Delete & File Snapshot · UndoVault for DeepSeek Harness, Cursor & Claude Code. AI误删恢复与文件快照回滚：Agent删除移动或覆盖文件前自动拍备份快照，支持撤销删除与文件恢复，删错后按时间线查看改动并一键恢复删除文件回原位；不依赖git，存本机。",
   "capabilities": [
     "Snapshot the affected files before an agent's shell command deletes, moves, renames or overwrites them (rm, mv, git clean, sed -i, >, Remove-Item, del …); automatic in Claude Code, Cursor, Codex and DeepSeek Harness, manual snapshots elsewhere",
     "When the files cannot be known in advance, capture the working folder as a clearly marked partial snapshot",
