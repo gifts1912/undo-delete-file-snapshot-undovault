@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.22 (2026-12-29)
+
+- Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
+
 ## 0.1.21 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.
