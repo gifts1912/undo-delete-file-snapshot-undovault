@@ -2,6 +2,8 @@
 
 Undo delete and file snapshot: before an AI agent deletes, moves or overwrites files, snapshot them; restore with a one-click rollback from a timeline. Automatic in Claude Code, Cursor, Codex and DeepSeek Harness; snapshots stay local.
 
+![UndoVault Live UI Demo](https://www.zhiyuanv.com/gifs/demo-undovault-en.gif)
+
 ## Features
 
 - Snapshot the affected files before an agent's shell command deletes, moves, renames or overwrites them (rm, mv, git clean, sed -i, >, Remove-Item, del …); automatic in Claude Code, Cursor, Codex and DeepSeek Harness, manual snapshots elsewhere
@@ -14,6 +16,8 @@ Undo delete and file snapshot: before an AI agent deletes, moves or overwrites f
 # AI误删恢复与文件快照回滚 · UndoVault
 
 agent 用命令删除、移动、改名、覆盖文件之前，先给受影响的文件拍一份快照；删错了、改坏了，在时间线里看清楚每个文件现在是什么样，一键恢复到原位。快照只存在本机，不依赖 git，拍快照和恢复都不经过模型。
+
+![误删恢复·UndoVault 真实界面演示](https://www.zhiyuanv.com/gifs/demo-undovault-zh.gif)
 
 ## 能做什么
 
