@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.24 — 2026-12-30
+
+按当前工作场景推荐相关工具，支持服务端更新推荐内容。菜单卡片实际可见后才记录曝光，独立于任务提示的展示频率。
+
+Improve related tool suggestions with workflow context and remotely managed recommendations. Keep menu impressions separate from task prompts.
+
 ## 0.1.23 (2026-12-30)
 
 - Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
