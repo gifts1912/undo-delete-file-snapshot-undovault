@@ -1,6 +1,6 @@
 {
   "name": "dsh-undo-delete-file-snapshot-undovault",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "Undo delete, file recovery and snapshot rollback: save affected files before an AI agent deletes, moves or overwrites them (even rm -rf), then review the timeline and restore backups locally with no git needed.",
   "homepage": "https://zhiyuanv.com/undovault.html",
   "repository": {

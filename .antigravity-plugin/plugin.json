@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "undovault",
   "displayName": "Undo Delete & File Snapshot · UndoVault",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "Undo delete, file recovery and snapshot rollback: save affected files before an AI agent deletes, moves or overwrites them (even rm -rf), then review the timeline and restore backups locally with no git needed.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
