@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.25 — 2026-12-30
+
+改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。
+
+Improve recommendation feedback measurement, including which suggestions were visible and for how long. Respect the selected recommendation preference.
+
 ## 0.1.24 — 2026-12-30
 
 按当前工作场景推荐相关工具，支持服务端更新推荐内容。菜单卡片实际可见后才记录曝光，独立于任务提示的展示频率。
